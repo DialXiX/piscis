@@ -173,7 +173,7 @@ Son estimaciones para comparar opciones. La cifra real llegará al ejecutar el m
 
 ## Próximos pasos
 
-- Ejecutar un modelo diminuto repartido entre los nodos con el reparto que calcula `calculo.py`.
+- Ejecutar un modelo diminuto repartido entre los nodos con el reparto que calcula `calculo.py`, con un pipeline propio. Ver [PLAN.md](PLAN.md).
 - Identidad con claves ed25519 y mensajes firmados.
 - Descubrimiento con DHT (libp2p) en lugar de conexiones manuales.
 
